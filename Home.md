@@ -1,1 +1,1 @@
-Welcome to the site-template wiki!
+* [Подготовка системы](requirements)
